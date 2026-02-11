@@ -1,0 +1,35 @@
+adapters_pkg:
+  ros__parameters:
+    image_topic: /front_camera_rgb/image_raw
+    camera_info_topic: /front_camera_rgb/camera_info_fixed
+    cones_topic: /cones/poses
+    output_topic: /camera_cones_coloured
+
+    # Intrinsic fallbacks (used until CameraInfo arrives)
+    fx: 1108.7333333333331
+    fy: 1108.7333333333331
+    cx: 640.0
+    cy: 360.0
+    image_width: 1280
+    image_height: 720
+
+    # ROI sampling + gating
+    roi_half: 24
+    min_pixels: 30
+    min_z_opt: 0.2
+    in_bounds_margin_px: 4.0
+    max_image_age_sec: 0.50
+
+    # HSV thresholds (OpenCV hue 0..179)
+    h_blue_min: 70
+    h_blue_max: 140
+    h_yel_min: 10
+    h_yel_max: 50
+    h_org_min: 1
+    h_org_max: 8
+    s_min: 50
+    v_min: 50
+    big_orange_min_roi_px: 440
+
+    # Vertical bias for ROI placement (pixels)
+    y_bias_px: -12

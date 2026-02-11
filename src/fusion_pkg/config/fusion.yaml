@@ -1,0 +1,25 @@
+fusion_pkg:
+  ros__parameters:
+    # Topics
+    cones_poses_topic: /cones/poses
+    camera_cones_topic: /camera_cones_coloured
+    camera_info_topic: /front_camera_rgb/camera_info_fixed
+
+    # Intrinsics (fallbacks if CameraInfo is atypical/missing)
+    fx: 1108.7333333333331
+    fy: 1108.7333333333331
+    cx: 640.0
+    cy: 360.0
+    img_width: 1280
+    img_height: 720
+
+    # Use fx/fy from CameraInfo, but keep cx/cy from this file when true
+    prefer_param_centers: true
+
+    # Association & gating
+    slop_sec: 0.15
+    in_bounds_margin_px: 4.0
+    max_assoc_px: 30.0
+    min_z_opt: 0.2
+
+    publish_debug: false

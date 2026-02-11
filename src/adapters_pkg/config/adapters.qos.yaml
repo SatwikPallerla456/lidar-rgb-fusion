@@ -1,0 +1,6 @@
+adapters_pkg:
+  ros__parameters:
+    input_topic: /carmaker/Pandar40p/cone_detections
+    output_topic: /cones/poses
+    override_frame: Cam_F
+    log_every_n_msgs: 20

@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>fusion_pkg</name>
+  <version>0.1.1</version>
+  <description>LiDAR+camera cone fusion; publishes bristol_msgs/ConeArrayWithCovariance.</description>
+  <maintainer email="pallerlasatwik456@gmail.com"> pallerlasatwik456</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_python</buildtool_depend>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>builtin_interfaces</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>visualization_msgs</exec_depend>
+  <exec_depend>message_filters</exec_depend>
+  <exec_depend>numpy</exec_depend>
+  <exec_depend>bristol_msgs</exec_depend>
+  <exec_depend>rviz2</exec_depend>
+
+  <test_depend>ament_pytest</test_depend>
+  <test_depend>ament_flake8</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
