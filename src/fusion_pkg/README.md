@@ -1,5 +1,3 @@
-Here’s your doc updated to match the current `colorize_cones` node and YAML defaults you’re using (no invented params; aligned names, values, logs, and tables; added `y_bias_px`; removed `sync_slop` from `colorize_cones` since it’s not a parameter there).
-
 ---
 
 # UWE-AI Cone Fusion (LiDAR + Camera)
